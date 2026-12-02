@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ivan Bonari — Narrative Design Portfolio</title>
-<meta name="description" content="Narrative design portfolio: writing samples, branching-narrative work, and freelance credentials.">
+<title>Ivan Vedeneev — Narrative Design Portfolio</title>
+<meta name="description" content="Narrative design portfolio: writing samples, branching-narrative work, and freelance credentials">
 <meta name="robots" content="noindex, follow">
 <link rel="stylesheet" href="styles.css?v=28">
 <link rel="icon" type="image/png" href="favicon.png">
@@ -13,9 +13,21 @@
 
 <header class="site-header">
   <div class="wrap">
-    <nav class="main-nav" aria-label="Primary" style="justify-content:flex-start; gap:36px;">
-      <a href="index.html">Home</a>
-      <a href="books.html">Books</a>
+    <nav class="main-nav" aria-label="Primary">
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html" target="_blank" rel="noopener noreferrer">Author's Site</a>
+        <a href="books.html" target="_blank" rel="noopener noreferrer">Books</a>
+            </div>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <a href="narrative.html" class="active">EN</a>
+          <span>/</span>
+          <a href="ru/narrative.html">RU</a>
+        </div>
+      </div>
     </nav>
   </div>
 </header>
@@ -25,9 +37,9 @@
     <div class="wrap">
       <h1>Narrative Design Portfolio</h1>
       
-      <p class="series-desc lang-en">Hello and welcome! If you are here, you've probably seen my application. I want to be honest from the beginning-I'm not a Narratice Designer-but don't rush to exit.</p>
+      <p class="series-desc lang-en">Hello and welcome! If you're here, you've probably seen my application. I want to be honest from the start: I'm not a narrative designer (yet), but don't rush to exit. Because I'm better! ;)</p>
       
-      <p class="series-desc lang-en">I have almost twenty years of writing expirience and more then seven as a Product Manager. It means that I not only know how to create texts, but also how all development works, wich not all Produc Designers could afford. Please, read samples below and <a href="https://substack.com/@ivanbonari">substack</a> if you'd like examples of non-fiction texts. All the best!</p>
+      <p class="series-desc lang-en">I have almost twenty years of writing experience and more than seven as a Product Manager. That means I know not only how to write, but also how development actually works, which not every narrative designer can say. Please read the samples below and my <a href="https://ivanbanari.substack.com">Substack</a> to see how I write non-fiction.</p>
     </div>
   </section>
 
@@ -47,8 +59,8 @@
           <a class="read-more" href="samples/sample-2.html">Read full sample →</a>
         </div>
         <div class="sample-card">
-          <h3>The Last Bullet — Dark Monologue</h3>
-          <p>Raindrops are flocking  into rivulets and quickly flow down the huge floor-to-ceiling glass. The downpour does not want to come to an end! It has been going on for a whole week, and only occasionally it’s giving people tiny moments of rest.</p>
+          <h3>The Last Bullet — Dark Inner Monologue</h3>
+          <p>Raindrops are flocking into rivulets and quickly flow down the huge floor-to-ceiling glass. The downpour does not want to come to an end! It has been going on for a whole week, and only occasionally it’s giving people tiny moments of rest.</p>
           <a class="read-more" href="samples/sample-3.html">Read full sample →</a>
         </div>
       </div>
@@ -59,8 +71,9 @@
     <div class="wrap">
       <h2 class="section-title">Interactive Story</h2>
       <p class="series-desc lang-en">
-       Hard Night is a small interactive noir detective story with dialogue trees. All players' choices are important and lead to different endinds. Try it to watch how I can work with quests and multiple plot branches.</p>
-      <a class="btn btn-solid" href="samples/hard_night_demo.html" target="_blank" rel="noopener noreferrer">Play</a>
+       Hard Night is a small interactive noir detective story with dialogue trees. All players' choices are important and lead to different endings. A playable demo is coming soon: it shows how I work with quests and multiple plot branches.</p>
+      <!-- <a class="btn btn-solid" href="samples/hard_night_demo.html" target="_blank" rel="noopener noreferrer">Play</a> -->
+      <!-- <a class="btn btn-solid">WIP</a> --><p><b>WORK IN PROGRESS</b></p>
     </div>
   </section>
 
@@ -70,8 +83,7 @@
       <p class="series-desc lang-en">Open to freelance and contract narrative design work — quests, dialogue systems, branching structure, worldbuilding docs, whatever the project needs.
       </p>
       <div class="contact-links">
-        <a href="mailto:[bonari.ivan@gmail.com]">Email</a>
-        <a href="https://t.me/ddemorf" target="_blank" rel="noopener noreferrer">Telegram</a>
+        <a href="mailto:ddemorf@gmail.com">Email</a>
         <a href="https://linkedin.com/in/ivan-vedeneev" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="https://facebook.com/ivan.vedeneev.589" target="_blank" rel="noopener noreferrer">Facebook</a>
       </div>
@@ -81,21 +93,9 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <div class="footer-top">
-      <ul class="footer-nav">
-        <li><a href="index.html">Home page</a></li>
-        <li><a href="books.html">Books</a></li>
-      </ul>
-      <ul class="footer-links">
-        <li><a href="https://ivanbonari.substack.com">Substack</a></li>
-        <li><a href="https://www.amazon.com/stores/author/B0DYFCYRY9">Amazon</a></li>
-        <li><a href="https://www.goodreads.com/author/show/49860035.Ivan_Bonari">Goodreads</a></li>
-        <li><a href="https://t.me/ppd_writing">Telegram</a></li>
-      </ul>
-    </div>
     <div class="footer-bottom">
-      <span>© 2026 Ivan Bonari. All rights reserved</span>
-      <a href="privacy.html">Privacy policy</a>
+      <span>© 2026 Ivan Vedeneev. All rights reserved</span>
+      <a href="privacy.html" target="_blank" rel="noopener noreferrer">Privacy policy</a>
     </div>
   </div>
 </footer>
