@@ -509,6 +509,7 @@ section[id] {
 
 .bio-row {
   display: flex;
+  flex-direction: column-reverse;
   gap: 56px;
   align-items: center;
   margin-top: 56px;
@@ -527,12 +528,13 @@ section[id] {
   border: 1px solid var(--ink);
   border-radius: 50%;
   padding: 1%;
+  align-self: center;
 }
 
 .avatar {
   display: block;
-  width: 220px;
-  height: 220px;
+  width: 400px;
+  height: 400px;
   border-radius: 50%;
   object-fit: cover;
 }
@@ -937,14 +939,11 @@ section[id] {
   .nav-actions { gap: 14px; }
 
   /* Centered images */
-  .bio-row { flex-direction: column-reverse; gap: 32px; }
-  .avatar-frame { align-self: center; }
   .avatar { width: 160px; height: 160px; }
   .release-row { flex-direction: column; gap: 28px; }
   .cover-frame { align-self: center; }
   .release-cover { width: 200px; }
   .coming-soon-grid .cover-frame { align-self: center; }
-
   .section-title { font-size: 26px; }
 
   /* Reviews: horizontal swipe instead of vertical stack */
