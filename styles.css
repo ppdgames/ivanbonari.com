@@ -964,3 +964,17 @@ section[id] {
     scroll-snap-align: center;
   }
 }
+
+/*new h*/
+
+.release-body h4 {
+  font-family: var(--font-display);
+  margin: 0 0 0px;
+  font-weight: 700;
+}
+
+.release-body h2 {
+  font-family: var(--font-display);
+  margin: 0 0 18px;
+  font-weight: 700;
+}
